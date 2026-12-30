@@ -1,0 +1,16 @@
+{
+  "name": "code-mv-skills",
+  "version": "1.0.0",
+  "description": "3 套 100% 纯 Python 代码歌曲 MV 导演引擎技能包（复古双层像素 × 小克一镜到底 × 4K SSAA 赛璐璐红队门禁）",
+  "author": "messitecladillo-art",
+  "license": "MIT",
+  "repository": "https://github.com/messitecladillo-art/-mv",
+  "skills": [
+    "skills/retro-game-pixel-mv",
+    "skills/小克像素mv",
+    "skills/赛璐璐视频skill"
+  ],
+  "rules": [
+    "rules/AGENTS.md"
+  ]
+}

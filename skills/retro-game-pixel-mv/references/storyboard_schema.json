@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "title": "双人模式",
+    "subtitle": "2P CO-OP MODE",
+    "song_title": "示例曲目",
+    "artist": "示例歌手",
+    "story_tag": "故事：《双人模式》",
+    "credit_line": "像素动画 MV · 原创剧情",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "lyric_box_theme": "parchment"
+  },
+  "characters": {
+    "p1": {
+      "name": "阿乐",
+      "hair": "#261816",
+      "skin": "#F5C7A3",
+      "shirt": "#3D5A80",
+      "pants": "#252936",
+      "shoes": "#F2ECE4",
+      "accessory": null,
+      "long_hair": false
+    },
+    "p2": {
+      "name": "麦恩莉",
+      "hair": "#3B2118",
+      "skin": "#F8D1B2",
+      "shirt": "#FFD13B",
+      "pants": "#FFD13B",
+      "shoes": "#D9383A",
+      "accessory": "#FF6B8B",
+      "long_hair": true
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01_boot",
+      "type": "arcade_boot",
+      "start": 0.0,
+      "end": 3.0,
+      "transition_in": "hard_cut",
+      "params": {
+        "title": "双人模式",
+        "subtitle": "2P CO-OP",
+        "coin_drop_t": 1.2,
+        "accent": "#FF5C93"
+      }
+    },
+    {
+      "id": "s02_comic",
+      "type": "comic_panels",
+      "start": 3.0,
+      "end": 7.0,
+      "transition_in": "vertical_pan",
+      "params": {
+        "layout": "3_panel_break",
+        "shop_signs": ["花店", "唱片行"],
+        "onomatopoeia": "咔嚓",
+        "panel2_t": 0.8,
+        "panel3_t": 1.6,
+        "icon_mode": "broken_heart",
+        "prompt_text": "2P 加入?"
+      }
+    },
+    {
+      "id": "s03_street",
+      "type": "parallax_street",
+      "start": 7.0,
+      "end": 11.0,
+      "transition_in": "hard_cut",
+      "params": {
+        "palette": "arcade_night",
+        "rain": true,
+        "actors": ["p1"],
+        "umbrella": true,
+        "signs": ["花店", "ARCADE 游戏厅", "便利店 24H"],
+        "bubble_p1": "💔"
+      }
+    },
+    {
+      "id": "s04_boss",
+      "type": "boss_fight",
+      "start": 11.0,
+      "end": 15.0,
+      "transition_in": "hard_cut",
+      "params": {
+        "boss_name": "孤独怪",
+        "p1_label": "1P 阿乐",
+        "p2_label": "2P 麦恩莉",
+        "guard_t": 2.0,
+        "ko_t": 3.4
+      }
+    },
+    {
+      "id": "s05_mario",
+      "type": "platformer",
+      "start": 15.0,
+      "end": 20.0,
+      "transition_in": "white_flash",
+      "params": {
+        "stage_label": "1-1",
+        "infinite_time_t": 2.8,
+        "level_up_t": 3.8,
+        "level_up_text": "★ 双人模式 解锁 ★",
+        "mosaic_window": [2.0, 2.7],
+        "rainbow_bridge": true
+      }
+    },
+    {
+      "id": "s06_mono",
+      "type": "parallax_street",
+      "start": 20.0,
+      "end": 23.0,
+      "transition_in": "crossfade",
+      "params": {
+        "palette": "mono_flashback",
+        "rain": false,
+        "actors": ["p1"],
+        "umbrella": false,
+        "signs": ["MY ONLY", "面包"],
+        "bubble_p1": "..."
+      }
+    },
+    {
+      "id": "s07_photo",
+      "type": "photo_grid",
+      "start": 23.0,
+      "end": 27.0,
+      "transition_in": "hard_cut",
+      "params": {
+        "badge_text": "— 2P ♥ 双人模式 —",
+        "reveal_interval": 0.85
+      }
+    },
+    {
+      "id": "s08_vortex",
+      "type": "surreal_vortex",
+      "start": 27.0,
+      "end": 30.5,
+      "transition_in": "pixel_dissolve",
+      "params": {
+        "mode": "vortex",
+        "rescue_t": 1.8,
+        "achievement": {
+          "show_t": 0.8,
+          "title": "成就解锁",
+          "points": "+100",
+          "desc": "遇见你 · 双人模式"
+        }
+      }
+    },
+    {
+      "id": "s09_slot",
+      "type": "slot_machine",
+      "start": 30.5,
+      "end": 34.0,
+      "transition_in": "hard_cut",
+      "params": {
+        "machine_title": "命运老虎机",
+        "reels": ["对", "♥", "福", "你"]
+      }
+    },
+    {
+      "id": "s10_ferris",
+      "type": "amusement_ferris",
+      "start": 34.0,
+      "end": 39.0,
+      "transition_in": "crossfade",
+      "params": {
+        "stall_sign": "爆米花",
+        "sky_neon": "MY ONLY",
+        "pause_window": [1.5, 3.0],
+        "pause_title": "PAUSE · 时间暂停",
+        "pause_resume": "继续 双人模式",
+        "fireworks": true
+      }
+    },
+    {
+      "id": "s11_outro",
+      "type": "continue_outro",
+      "start": 39.0,
+      "end": 43.0,
+      "transition_in": "hard_cut",
+      "params": {
+        "continue_dur": 2.0,
+        "players_line": "1P 阿乐 ♥ 2P 麦恩莉",
+        "end_mark": "— 完 —"
+      }
+    }
+  ],
+  "lyrics": [
+    { "start": 3.2, "end": 6.8, "text": "曾经受过一些伤害 却也坦然迎接将来" },
+    { "start": 7.2, "end": 10.8, "text": "怕爱再卷来 所以我已停止爱" },
+    { "start": 11.2, "end": 14.8, "text": "别让自己后悔 把眼泪收回" },
+    { "start": 15.2, "end": 19.8, "text": "感谢你的出现 过去的往事就如烟" },
+    { "start": 20.2, "end": 22.8, "text": "以为所谓的自由 是我一个人走" },
+    { "start": 23.2, "end": 26.8, "text": "不跟谁斗苦斗累 幸福就在我们指尖" },
+    { "start": 27.2, "end": 30.3, "text": "你就像是救了我 在广阔寂寞漩涡解脱" },
+    { "start": 30.7, "end": 33.8, "text": "管结果 是对 是错 是福 是祸" },
+    { "start": 34.2, "end": 38.8, "text": "那份爱没时限 感动得模糊了视线" }
+  ]
+}
